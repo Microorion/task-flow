@@ -1,2 +1,2 @@
 # task-flow
-repositorio do projeto full-stack
+Repositorio do projeto Full-Stack
